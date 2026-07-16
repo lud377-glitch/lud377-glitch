@@ -1,4 +1,6 @@
-## Hi there 👋
+Olá, me chamo Ludmilla de Paula, tenho 17 anos e atualmente estou cursando o 3° do ensino médio na escola Embaixador José Bonifácio.
+Faço curso técnico de informática.
+
 
 <!--
 **lud377-glitch/lud377-glitch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
